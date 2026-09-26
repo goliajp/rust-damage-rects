@@ -7,10 +7,9 @@
 //!
 //! Budgets sized against the slowest realistic target (GitHub Actions
 //! `ubuntu-latest` runner, ~2–4× slower than a recent Apple Silicon
-//! Mac), per `.claude/rules/rust/patterns.md`. A local dev machine
-//! will typically be well under budget; that is expected. The goal is
-//! to catch regressions on the slowest surface, not set a vanity
-//! number for fast hardware.
+//! Mac). A local dev machine will typically be well under budget; that
+//! is expected. The goal is to catch regressions on the slowest
+//! surface, not set a vanity number for fast hardware.
 //!
 //! Never weaken a budget without re-measuring P95 on the CI runner
 //! and justifying in the commit message.
